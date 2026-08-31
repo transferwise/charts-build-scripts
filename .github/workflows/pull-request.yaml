@@ -9,7 +9,7 @@ jobs:
     container: 
       image: rancher/dapper:v0.5.4
     steps:
-      - uses: actions/checkout@v1
+      - uses: actions/checkout@v5
       - name: Run CI
         run: dapper ci
 
@@ -17,7 +17,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
     - name: Checkout 
-      uses: actions/checkout@v3
+      uses: actions/checkout@v5
 
     - name: Build binaries
       env:
@@ -25,7 +25,7 @@ jobs:
       run: make build
 
     - name: Checkout charts Repo
-      uses: actions/checkout@v3
+      uses: actions/checkout@v5
       with:
         repository: rancher/charts
         path: charts
